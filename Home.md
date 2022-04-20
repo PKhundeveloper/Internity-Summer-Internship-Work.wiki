@@ -1,17 +1,11 @@
----
+# Table of Contents
+1. [Example](#example)
+2. [Example2](#example2)
+3. [Third Example](#third-example)
+4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
 
-title: Help Center
 
-navigation:
-  - section: Help Center
-  - document: overview_doc
-    label: Overview
-  - document: data_sources_doc
-    label: Data Sources
-  - document: data_definitions_doc
-    label: Data Definitions
-  - document: faq_doc
-    label: FAQ
-  - document: release_notes_doc
-    label: Release Notes
----
+## Example
+## Example2
+## Third Example
+## [Fourth Example](http://www.fourthexample.com) 
